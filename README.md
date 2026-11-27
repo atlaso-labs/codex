@@ -54,7 +54,7 @@ Recalled memory is injected as a plain branded block — no instructions, the mo
 === Atlaso Memory ===
 ```
 
-Hooks **fail open**: any error → silent no-op, your turn proceeds. Free plan = local-only; paid = cloud sync across devices.
+Hooks **fail open**: any error → silent no-op, your turn proceeds. Cloud sync across every device and tool is free.
 
 ## Privacy
 
